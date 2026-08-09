@@ -1,2 +1,17 @@
 /.venv
 /scripts
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+*.tfvars       # if you put secrets/account IDs in these
+
+# Binaries
+terraform.exe
+*.exe
+
+# Build artifacts
+build/
